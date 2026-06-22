@@ -1,7 +1,7 @@
-# 💫 Hi 👋, I'm Brijesh Jaiswal
+# Hi 👋, I'm Brijesh Jaiswal
 **A passionate Data Scientist || ML Engineer**
 
-Email Me 👉 ✉️ **bjramshila@gmail.com** For Collaboration/Project or Anything Else. 😊😊
+Email Me 👉 ✉️ **bjramshila@gmail.com** For Collaboration/Project or Anything Else.
 
 - 🔭 **I’m currently working on:** Time Series Forecasting Using RNN With Hyperparameter Tunning Based on Box Behnkend Design
 - 🌱 **I’m currently learning:** LLM GenAi
@@ -22,8 +22,6 @@ Email Me 👉 ✉️ **bjramshila@gmail.com** For Collaboration/Project or Anyth
 ## 🏆 GitHub Trophies
 ![](https://github-profile-trophy.vercel.app/?username=BrijaiDataScie&theme=radical&no-frame=false&no-bg=true&margin-w=4)
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
 ### 🔝 Top Contributed Repo
 ![](https://github-contributor-stats.vercel.app/api?username=BrijaiDataScie&limit=5&theme=dark&combine_all_yearly_contributions=true)
